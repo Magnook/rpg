@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-pixel: 'Silkscreen', ui-monospace, monospace;
+    --font-title: 'Press Start 2P', 'Silkscreen', monospace;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #09070d;
+    font-family: var(--font-pixel);
+    overflow: hidden;
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior: none;
+  }
+}
+
+.font-pixel {
+  font-family: var(--font-pixel);
+  font-variant-numeric: tabular-nums;
+}
+
+.font-title {
+  font-family: var(--font-title);
+}
+
+.pixelated {
+  image-rendering: -moz-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Classic Warspear-style beveled metallic RPG frame */
+.rpg-panel {
+  background-color: #14121b;
+  border: 2px solid #07050a;
+  box-shadow:
+    inset 2px 2px 0 #5b5770,
+    inset -2px -2px 0 #262235,
+    0 4px 0 rgba(0, 0, 0, 0.55);
+}
+
+.rpg-panel-amber {
+  background-color: #1e160d;
+  border: 2px solid #07050a;
+  box-shadow:
+    inset 2px 2px 0 #d97706,
+    inset -2px -2px 0 #663408,
+    0 4px 0 rgba(0, 0, 0, 0.55);
+}
+
+.rpg-panel-violet {
+  background-color: #181124;
+  border: 2px solid #07050a;
+  box-shadow:
+    inset 2px 2px 0 #8b5cf6,
+    inset -2px -2px 0 #39205d,
+    0 4px 0 rgba(0, 0, 0, 0.55);
+}
+
+.rpg-panel-danger {
+  background-color: #210e15;
+  border: 2px solid #07050a;
+  box-shadow:
+    inset 2px 2px 0 #e11d48,
+    inset -2px -2px 0 #5c1026,
+    0 4px 0 rgba(0, 0, 0, 0.55);
+}
+
+.rpg-btn {
+  background-color: #221f30;
+  border: 2px solid #07050a;
+  box-shadow:
+    inset 2px 2px 0 #6b6782,
+    inset -2px -2px 0 #14111c;
+}
+
+.rpg-btn:hover {
+  background-color: #2e2a42;
+}
+
+.rpg-btn:active {
+  box-shadow:
+    inset 2px 2px 0 #14111c,
+    inset -2px -2px 0 #6b6782;
+}
+
+.rpg-bar-track {
+  background-color: #0b0910;
+  border: 2px solid #050408;
+  box-shadow: inset 1px 1px 0 #231f2e, inset -1px -1px 0 #464259;
+}
+
+.gcd-dither {
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(245, 158, 11, 0.42) 0px,
+    rgba(245, 158, 11, 0.42) 3px,
+    rgba(120, 53, 15, 0.55) 3px,
+    rgba(120, 53, 15, 0.55) 6px
+  );
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
