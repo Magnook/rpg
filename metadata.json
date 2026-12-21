@@ -1,0 +1,6 @@
+{
+  "name": "Guardião do Pacto",
+  "description": "Protótipo tático 2D top-down de RPG de ação focado em gerenciamento de energia e cooldown compartilhado (GCD) da árvore de habilidades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
